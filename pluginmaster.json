@@ -5,6 +5,7 @@
     "InternalName": "SuitKing",
     "AssemblyVersion": "0.1.3.0",
     "Description": "自动补齐或创建投影台套装，批量将装备存入收藏柜，也可自动提交筹备稀有品。",
+    "DescriptionLoc": "自动补齐或创建投影台套装，批量将装备存入收藏柜，也可自动提交筹备稀有品。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Momikk/SuitKing",
     "Tags": [
@@ -19,6 +20,7 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/Momikk/SuitKing/main/images/icon.png",
     "Punchline": "整理投影台套装和收藏柜装备。",
+    "PunchlineLoc": "整理投影台套装和收藏柜装备。",
     "AcceptsFeedback": true,
     "DownloadCount": 0,
     "LastUpdate": 1796910648,
@@ -40,6 +42,7 @@
     "InternalName": "UndercutKing",
     "AssemblyVersion": "0.1.3.0",
     "Description": "高亮被压价的雇员商品，在背包标出当前雇员在售的同款物品，并显示被压价的商品数量。",
+    "DescriptionLoc": "高亮被压价的雇员商品，在背包标出当前雇员在售的同款物品，并显示被压价的商品数量。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Momikk/UndercutKing",
     "Tags": [
@@ -54,6 +57,7 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/Momikk/UndercutKing/main/images/icon.png",
     "Punchline": "高亮被压价的雇员商品。",
+    "PunchlineLoc": "高亮被压价的雇员商品。",
     "Changelog": "版本 0.1.3.0\n· 更新原生界面组件。\n· 改善设置窗口反复开关和插件重载时的稳定性。\nEnglish\n· Update the native interface components.\n· Improve stability when reopening settings or reloading the plugin.",
     "AcceptsFeedback": true
   },
@@ -69,6 +73,7 @@
     "InternalName": "RecycleKing",
     "AssemblyVersion": "0.1.8.0",
     "Description": "标记背包里的清单物品，支持批量出售、自动分解和兵装库「垃圾出库」。",
+    "DescriptionLoc": "标记背包里的清单物品，支持批量出售、自动分解和兵装库「垃圾出库」。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Momikk/RecycleKing",
     "Tags": [
@@ -83,6 +88,7 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/Momikk/RecycleKing/main/images/icon.png",
     "Punchline": "整理回收清单，批量处理背包废品。",
+    "PunchlineLoc": "整理回收清单，批量处理背包废品。",
     "Changelog": "版本 0.1.8.0\n· 改善回收清单关闭、重开及开窗重载时的窗口处理。\nEnglish\n· Improve recycling-list handling when closing, reopening, or reloading the plugin with the window open.",
     "AcceptsFeedback": true
   }
